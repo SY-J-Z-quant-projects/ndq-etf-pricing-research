@@ -1,0 +1,10 @@
+Training / holdout,Dates and interval counts
+rule,First 80% training; final 20% evaluation
+train,"N: 198
+First start: 2025-10-10
+First end: 2025-10-13
+Last end: 2026-07-29"
+holdout,"N: 50
+First start: 2026-07-29
+First end: 2026-07-30
+Last end: 2026-10-08"

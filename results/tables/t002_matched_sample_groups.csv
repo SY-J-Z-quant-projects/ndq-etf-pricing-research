@@ -1,0 +1,5 @@
+Venue,Time convention,rows,Market quote valid,Futures quote valid,FX quote valid,Joint quote valid,Decisions at session end
+ASX,A0,4320,4320,4320,4320,4320,1
+ASX,A1,4320,4320,4320,4320,4320,1
+Cboe,A0,4320,4320,4320,4320,4320,1
+Cboe,A1,4320,4320,4320,4320,4320,1

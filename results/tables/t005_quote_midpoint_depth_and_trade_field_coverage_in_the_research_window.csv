@@ -1,0 +1,5 @@
+Instrument,Raw rows,Session rows,Valid quotes,Missing source midpoints recovered,Depth available,Bars with trade fields
+AUD/USD,34560,4320,4320,605,0,0
+ASX NDQ,17280,4320,4320,496,4320,1664
+Cboe NDQ,17280,4320,4320,4320,4320,454
+NQ futures,34560,4320,4320,2,4320,3894

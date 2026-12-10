@@ -1,0 +1,5 @@
+Instrument,Raw rows,Unparseable-time losses,Duplicate-key losses,Outside-session rows,Invalid session quotes,Retained session quotes
+AUD/USD,34560,0,0,30240,0,4320
+ASX NDQ,17280,0,0,12960,0,4320
+Cboe NDQ,17280,0,0,12960,0,4320
+NQ futures,34560,0,0,30240,0,4320

@@ -1,0 +1,4 @@
+Cluster,Full-day N,N in first 21 intervals,N in first 24 intervals,Training N (10:00–14:00),Evaluation N (14:00–16:00),Opening N,Mid-session N,Closing N
+0,737,0,3,466,271,88,578,71
+1,3562,0,0,2393,1169,251,3022,289
+2,21,21,21,21,0,21,0,0

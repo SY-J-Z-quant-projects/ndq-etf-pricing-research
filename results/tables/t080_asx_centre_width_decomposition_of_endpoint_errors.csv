@@ -1,0 +1,4 @@
+Venue,Centre input,Width / cost assumption,Rounding,Evaluation period,Unit,N,Centre MSE,One-quarter width MSE,Mean centre × width error,Bid MSE from identity,Ask MSE from identity
+ASX,Forward P2,Supplied hedge spreads,Outward rounded,14:00–16:00 evaluation,(AUD per unit)²,1440,0.0011851215277778,0.0015497048611111,-0.0026339930555556,0.0053688194444445,0.0001008333333333
+ASX,Rolling market-gap correction,Supplied hedge spreads,Outward rounded,14:00–16:00 evaluation,(AUD per unit)²,1440,3.0815972222222124e-05,0.0015463715277777,-3.364583333332495e-05,0.0016108333333333,0.0015435416666666
+ASX,Rolling market-gap correction,Rolling observed spread,Outward rounded,14:00–16:00 evaluation,(AUD per unit)²,1440,3.371527777777438e-05,4.121527777777776e-05,-7.361111111105896e-06,8.229166666665804e-05,6.756944444444624e-05

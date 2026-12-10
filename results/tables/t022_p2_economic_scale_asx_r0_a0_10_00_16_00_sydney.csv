@@ -1,0 +1,6 @@
+Measure,Value,Unit
+P2 mean error,-3.3122344713529857,AUD cents per ETF unit
+P2 mean error,-3.3122344713529857,ticks (AUD 0.01 each)
+Mean market full spread,1.7289351851852184,AUD cents per ETF unit
+P2 below the observed bid,4319.0,"of 4,320 intervals"
+Demeaned error RMSE,0.8235371866319355,bps of market midpoint

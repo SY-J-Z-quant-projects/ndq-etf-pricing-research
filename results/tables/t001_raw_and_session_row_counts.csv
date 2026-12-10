@@ -1,0 +1,5 @@
+RIC,Raw rows,Session rows,Valid quotes,Missing source midpoints recovered
+AUD=,34560,4320,4320,605
+ASX,17280,4320,4320,496
+Cboe,17280,4320,4320,4320
+NQc1,34560,4320,4320,2

@@ -1,0 +1,3 @@
+Venue,N,Spread mean bps,Spread median bps,Spread max bps,Top displayed depth median units,Positive trade count bars,Trade fields present bars,Midpoint update changed adjacent pairs,Midpoint update eligible adjacent pairs,Midpoint update fraction,Midpoint update method
+ASX,4320,2.690234630568274,3.1104199066867837,4.6805523051721885,26175.0,1664,1664,1293,4319,0.2993748552905765,Decimal raw Close Bid/Ask midpoint; first bar excluded
+Cboe,4320,7.956677183988729,6.218905472637788,631.1207834602833,56498.0,454,454,1612,4319,0.3732345450335725,Decimal raw Close Bid/Ask midpoint; first bar excluded

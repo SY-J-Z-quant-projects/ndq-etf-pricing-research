@@ -1,0 +1,5 @@
+Comparison,Period,N,Adjusted rand index,Normalized mutual information,Main-to-comparator purity,Comparator-to-main purity
+Alternative seed 3667,Full day,4320,1.0,1.0,1.0,1.0
+Alternative seed 3668,Full day,4320,1.0,1.0,1.0,1.0
+"Six ETF quote features, excluding hedge volatility",Full day,4320,0.9977664913730389,0.9926727730782852,0.999537037037037,0.999537037037037
+ASX and Cboe spreads only,Full day,4320,0.0040548042500506,0.0543737109094104,0.6388888888888888,0.829398148148148

@@ -1,0 +1,3 @@
+Method,N,MAE (bps),RMSE (bps)
+Strict own-market midpoint persistence,3959,0.4894312052108877,0.8459194636973638
+Rolling market-gap correction,3959,0.6259017215448182,0.7846233599703043

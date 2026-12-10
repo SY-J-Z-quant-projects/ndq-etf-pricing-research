@@ -1,0 +1,4 @@
+Reference,Original label (UTC),Assumed A0 availability (UTC),Price convention,Evidence and limitation
+R0,Exact synchronized timestamp not supplied,Unverified,Futures PX SETTLE; FX WMCO Rate,Source/cache reconciled; synchronization not established
+R1,2026-10-08T19:59:55Z,2026-10-08T20:00:00Z,NQ/FX Close Bid/Ask midpoint,Original row reconciled; bar endpoints remain assumed
+R2,2026-10-08T20:00:00Z,2026-10-08T20:00:05Z,NQ/FX Close Bid/Ask midpoint,Original row reconciled; bar endpoints remain assumed

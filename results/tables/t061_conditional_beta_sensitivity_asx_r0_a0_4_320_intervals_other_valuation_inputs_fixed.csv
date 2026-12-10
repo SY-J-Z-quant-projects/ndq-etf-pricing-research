@@ -1,0 +1,4 @@
+Fixed beta scenario,Beta,N,Maximum absolute change (AUD),Changes above one tick
+Training point estimate,0.9971169481196762,4320,0.0010048015219830805,0
+HAC interval lower endpoint,0.9700919048360754,4320,0.010423572237954743,67
+HAC interval upper endpoint,1.024141991403277,4320,0.008413969193988582,0

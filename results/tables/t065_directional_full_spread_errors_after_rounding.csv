@@ -1,0 +1,7 @@
+Venue,Session,Model,Rounding,Measure,Unit,N,Bias,MAE,RMSE
+ASX,Full day,Q0,Outward rounded,Full spread,bps relative to own-venue midpoint,4320,9.335336344143096,9.335336344143096,9.402102421378128
+ASX,Full day,Q1,Outward rounded,Full spread,bps relative to own-venue midpoint,4320,11.83693339005953,11.83693339005953,12.029369396127274
+ASX,Full day,Directional cost quotes,Outward rounded,Full spread,bps relative to own-venue midpoint,4320,11.83765378698391,11.83765378698391,12.030208084995282
+Cboe,Full day,Q0,Outward rounded,Full spread,bps relative to own-venue midpoint,4320,4.0687711917424085,8.742822440831164,35.71110536212622
+Cboe,Full day,Q1,Outward rounded,Full spread,bps relative to own-venue midpoint,4320,6.570321265249976,11.222955537551716,36.1632856378215
+Cboe,Full day,Directional cost quotes,Outward rounded,Full spread,bps relative to own-venue midpoint,4320,6.571041718249463,11.223675990551204,36.1635026549772

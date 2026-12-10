@@ -1,0 +1,5 @@
+Venue,Session,Model,Unit,N,Bias,MAE,RMSE
+ASX,Full day,P2,bps relative to own-venue midpoint,4320,-5.153676997642804,5.153676997642804,5.2190612272513395
+ASX,Full day,Directional valuation,bps relative to own-venue midpoint,4320,-5.153320197688055,5.153320197688055,5.218708955806084
+Cboe,Full day,P2,bps relative to own-venue midpoint,4320,-5.26084460328287,5.26084460328287,8.272167791838426
+Cboe,Full day,Directional valuation,bps relative to own-venue midpoint,4320,-5.260487807510467,5.260487807510467,8.27194066549138

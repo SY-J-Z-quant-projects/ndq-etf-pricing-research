@@ -1,0 +1,29 @@
+Venue,Quote model id,N,Any side changed,Any side changed percent,Bid changed,Ask changed,Both sides changed,Center below one tick but quote changed,Delta counts AUD
+ASX,Q0,4320,374,8.657407407407407,175,199,0,374,"Bid / '-0.01': 175
+Bid / '0.00': 4145
+Ask / '-0.01': 199
+Ask / '0.00': 4121
+Full spread / '-0.01': 199
+Full spread / '0.00': 3946
+Full spread / '0.01': 175"
+ASX,Q1,4320,383,8.86574074074074,190,218,25,383,"Bid / '-0.01': 190
+Bid / '0.00': 4130
+Ask / '-0.01': 218
+Ask / '0.00': 4102
+Full spread / '-0.01': 193
+Full spread / '0.00': 3962
+Full spread / '0.01': 165"
+Cboe,Q0,4320,374,8.657407407407407,175,199,0,374,"Bid / '-0.01': 175
+Bid / '0.00': 4145
+Ask / '-0.01': 199
+Ask / '0.00': 4121
+Full spread / '-0.01': 199
+Full spread / '0.00': 3946
+Full spread / '0.01': 175"
+Cboe,Q1,4320,383,8.86574074074074,190,218,25,383,"Bid / '-0.01': 190
+Bid / '0.00': 4130
+Ask / '-0.01': 218
+Ask / '0.00': 4102
+Full spread / '-0.01': 193
+Full spread / '0.00': 3962
+Full spread / '0.01': 165"

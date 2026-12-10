@@ -1,0 +1,8 @@
+Check,Count
+raw_records,1827
+numeric_intervals,249
+calendar_screened,248
+calendar_excluded,1
+Intervals with fully verified source conventions,0
+train,198
+holdout,50

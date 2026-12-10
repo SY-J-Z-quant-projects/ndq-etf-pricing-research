@@ -1,0 +1,4 @@
+Sample,N,Unit-beta RMSE (bps),Training-beta RMSE (bps),Unit-beta SSE share (%)
+All holdout intervals (main comparison),50,17.136405697301598,16.99878867894978,100.0
+2026-09-18 to 2026-09-21,1,117.95228717553785,116.81218720637133,94.755244833067
+Other intervals (influence diagnostic; no refit),49,3.96432551121589,4.047810563757366,5.244755166933004

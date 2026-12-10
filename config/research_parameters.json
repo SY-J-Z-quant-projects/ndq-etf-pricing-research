@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "instruments": {
+    "ndq_primary": {
+      "ric": "NDQ.AX",
+      "unit": "AUD_per_ETF_unit"
+    },
+    "ndq_supplementary": {
+      "ric": "NDQ.CHA",
+      "unit": "AUD_per_ETF_unit"
+    },
+    "nq_intraday": {
+      "ric": "NQc1",
+      "alias_underlying_ric": "NQZ26",
+      "unit": "index_points"
+    },
+    "fx": {
+      "ric": "AUD=",
+      "unit": "USD_per_AUD"
+    }
+  },
+  "time": {
+    "internal_timezone": "UTC",
+    "display_and_log_timezone": "Australia/Sydney",
+    "target_date_sydney": "2026-10-09",
+    "valuation_date_us": "2026-10-08",
+    "bar_seconds": 5,
+    "primary_bar_scenario": "A0",
+    "primary_bar_convention": "assumed_start_label_close_available_plus_5s",
+    "bar_convention_verified": false,
+    "primary_available_delay_seconds": 5,
+    "conservative_hedge_lag_bars": 1,
+    "session_filter_field": "market_label_time_utc",
+    "session_start_inclusive": "10:00:00",
+    "session_end_exclusive": "16:00:00",
+    "segments": [
+      [
+        "open",
+        "10:00:00",
+        "10:30:00"
+      ],
+      [
+        "middle",
+        "10:30:00",
+        "15:30:00"
+      ],
+      [
+        "close",
+        "15:30:00",
+        "16:00:00"
+      ]
+    ],
+    "join_key": "assumed_available_time",
+    "primary_join": "exact",
+    "forward_fill": false,
+    "interpolation": false,
+    "asof_enabled": false,
+    "asof_tolerance_seconds": null,
+    "historical_information_cutoff_utc": "2026-10-08T23:00:00Z",
+    "session_filter_timezone": "Australia/Sydney"
+  },
+  "basket": {
+    "S0_usd": 8931795.610457448,
+    "C0_usd": 235,
+    "D_etf_units": 200000,
+    "expected_stock_count": 101
+  },
+  "pricing_reference": {
+    "default_id": "R0",
+    "scenarios": {
+      "R0": {
+        "F0_points": 30969.5,
+        "X0_usd_per_aud": 0.69625,
+        "source": "Fixed basket valuation reference",
+        "exact_stock_close_synchronization_verified": false
+      },
+      "R1": {
+        "F0_points": 30976.25,
+        "X0_usd_per_aud": 0.69605,
+        "source_label_utc": "2026-10-08T19:59:55Z",
+        "source": "Reconstructed midpoint at the stated source timestamp"
+      },
+      "R2": {
+        "F0_points": 30984.875,
+        "X0_usd_per_aud": 0.69605,
+        "source_label_utc": "2026-10-08T20:00:00Z",
+        "source": "Reconstructed midpoint at the stated source timestamp"
+      }
+    }
+  },
+  "cost_reference": {
+    "id": "CE",
+    "K_E_aud": 12828769.278933497,
+    "F_E_points": 30969.5,
+    "X_E_usd_per_aud": 0.69625,
+    "source": "Fixed basket cost assumptions; parameters are illustrative rather than observed firm execution costs",
+    "fixed_creation_fee_aud": 1300,
+    "variable_creation_rate": 0.000175,
+    "futures_full_spread_points": 0.75,
+    "fx_full_spread_usd_per_aud": 5e-05,
+    "margin_one_side_rate": 0.0001,
+    "basis_full_rate": 0.0002,
+    "tick_aud": 0.01,
+    "fixed_fee_basket_scenarios": [
+      1,
+      5,
+      "infinity"
+    ],
+    "expected_h_E_rate": 0.0005243500703553347
+  },
+  "models": {
+    "pricing": [
+      "T",
+      "P0",
+      "P1",
+      "P2"
+    ],
+    "pricing_primary": "P2",
+    "beta_baseline": 1,
+    "quote": [
+      "Q0",
+      "Q1"
+    ],
+    "quote_controlled_center": "P2",
+    "beta_final": null,
+    "formulas_authority": "docs/METHODOLOGY.md",
+    "reference_quote_pair": "T+Q0"
+  },
+  "validation": {
+    "unrounded_price_abs_aud": 1e-08,
+    "basket_abs_currency": 1e-06,
+    "rounded_price": "exact_decimal_cent",
+    "e0_expected": {
+      "NAV0_aud": 64.14384639466749,
+      "Ft_points": 31266,
+      "Xt_usd_per_aud": 0.695,
+      "V_aud": 64.87442659505973,
+      "bid_raw_aud": 64.84040968491036,
+      "ask_raw_aud": 64.9084435052091,
+      "bid_tick_aud": 64.84,
+      "ask_tick_aud": 64.91
+    }
+  },
+  "evaluation": {
+    "primary_market_ric": "NDQ.AX",
+    "secondary_market_ric": "NDQ.CHA",
+    "common_sample": "intersection_within_market_model_group_reference_time_scenario",
+    "bps_multiplier": 10000,
+    "market_comparison_denominator": "market_mid_aud",
+    "metrics": [
+      "Bias",
+      "MAE",
+      "RMSE"
+    ],
+    "equal_weight_valid_bars": true
+  },
+  "source_files": {
+    "ndq": "ndq.csv",
+    "nq": "nq.csv",
+    "fx": "fx.csv"
+  }
+}

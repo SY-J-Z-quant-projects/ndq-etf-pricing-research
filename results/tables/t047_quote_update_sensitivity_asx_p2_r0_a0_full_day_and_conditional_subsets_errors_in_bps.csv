@@ -1,0 +1,5 @@
+Event-count condition,N,Bias (bps),RMSE (bps)
+All original intervals,4320,-5.153676997642866,5.219061227251394
+NQ and FX: at least one side updates in each,3714,-5.1726423010406375,5.238170044411615
+FX: at least one side updates,3715,-5.172426194343927,5.237955669351099
+FX: neither side updates,605,-5.038547632776012,5.1015060510325325

@@ -1,0 +1,5 @@
+Source,Records,Instrument(s),Coverage start,Coverage end
+AU ETF NDQ 20261009 Intraday 5 Sec.csv,34560,"NDQ.AX, NDQ.CHA",2026-10-08T13:00:00Z,2026-10-09T12:59:55Z
+US FUT NQ 20261008-09 Intraday 5 Sec.csv,34560,NQc1,2026-10-08T00:00:00Z,2026-10-09T23:59:55Z
+FX AUD USD 20261008-09 Intraday 5 Sec UTC.csv,34560,AUD=,2026-10-08T00:00:00Z,2026-10-09T23:59:55Z
+US ETF Nasdaq 100 20261009 EOD 1yr.csv,1827,7 daily RICs,2025-10-10 (trade date only),2026-10-09 (trade date only)

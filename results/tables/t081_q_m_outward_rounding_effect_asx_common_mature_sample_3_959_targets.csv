@@ -1,0 +1,4 @@
+Measure,Value,Unit
+Common mature observations,3959.0,five-second intervals
+Outward rounding adds exactly one tick,3864.0,five-second intervals
+Share with exactly one additional tick,97.60040414246022,% of common mature sample

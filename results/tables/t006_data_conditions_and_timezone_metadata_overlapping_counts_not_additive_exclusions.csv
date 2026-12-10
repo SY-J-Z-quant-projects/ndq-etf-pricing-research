@@ -1,0 +1,12 @@
+Check,All supplied intraday rows,Research-window rows
+Missing bid or ask,0,0
+Non-numeric bid or ask,0,0
+Price placeholder,0,0
+Unparseable timestamp,0,0
+Non-finite bid or ask,0,0
+Non-positive bid or ask,0,0
+Crossed quote,2249,0
+Locked quote,185,0
+Duplicate instrument-time key,0,0
+Off-grid timestamp,0,0
+"UTC timestamp with separate venue offset (metadata, not a quality defect)",34560,4320
