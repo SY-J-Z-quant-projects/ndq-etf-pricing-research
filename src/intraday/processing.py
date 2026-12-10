@@ -1,4 +1,6 @@
-"""Audited intraday standardization and exact-time panels (data contract 1.0).
+"""Intraday quote validation and exact-time panels.
+
+See docs/DATA.md for CSV fields and availability conventions.
 
 The public function reads only the explicitly supplied CSV paths and never
 writes files. ``quotes`` preserves every input row; ``canonical_quotes`` is

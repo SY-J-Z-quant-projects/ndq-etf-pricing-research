@@ -7,7 +7,7 @@ Start with the [research note](../reports/research_note.md) for the main finding
 | Section | Scientific question | Code and execution scope |
 | --- | --- | --- |
 | 1. Research design | How should structural value, costs and market quotes be compared? | [Common-sample evaluation](../src/integration/evaluation.py); study design and limitations in the analysis |
-| 2. Data and empirical sample | Which quotes are valid, aligned and available? | [Input processing](../src/intraday/processing.py), [data contract](DATA.md); validation and exact joins run in both commands |
+| 2. Data and empirical sample | Which quotes are valid, aligned and available? | [Input processing](../src/intraday/processing.py), [data contract](DATA.md); validation and exact joins run in all three calculation commands |
 | 3. Basket valuation and quote construction | How do basket/reference equations and cost rules define the baseline? | [Valuation](../src/pricing/values.py), [costs and rounding](../src/spread/core.py); local core command |
 | 4. Futures, FX and cash | What changes when model inputs are added in sequence? | T/P0/P1/P2 comparisons in [core pipeline](../src/pipeline.py) |
 | 5. Reference and timing sensitivity | How much do reference choices and availability assumptions matter? | R0/R1/R2 and A0/A1 in the core pipeline; exact input contribution tables are also preserved |
@@ -17,7 +17,7 @@ Start with the [research note](../reports/research_note.md) for the main finding
 | 9. Directional valuation | Do hedge-side direction and cost mapping explain quote errors? | [Directional engine](../src/spread/directional.py) is used in the forward command; the full saved directional interval and quote summaries remain available |
 | 10. Market-implied pricing | Do strictly past market gaps beat simple persistence? | [Forward midpoint models](../src/forecasting/models.py) and [forward pipeline](../src/forecasting/pipeline.py), runnable through the forward command |
 | 11. Cost allocation and quote prediction | Can centre, width and their error cancellation be separated? | [Forward quote models](../src/forecasting/quotes.py) and aggregate endpoint decomposition in the forward command |
-| 12. Learning experiments | Do pressure signals or descriptive clusters add useful information? | [Pressure](../src/diagnostics/pressure.py) and [clustering](../src/diagnostics/clustering.py) functions, [synthetic examples](../examples/diagnostics_demo.py) and saved results; separate prepared-input experiments, not part of either command |
+| 12. Learning experiments | Do pressure signals or descriptive clusters add useful information? | [Pressure](../src/diagnostics/pressure.py) and [clustering](../src/diagnostics/clustering.py) functions, [synthetic examples](../examples/diagnostics_demo.py) and saved results; separate prepared-input experiments, outside the three calculation commands |
 | 13. Research synthesis | Which improvements survive the right benchmark? | All main and negative findings, interpretation and limits in the analysis |
 | 14. Reproducibility | What is saved, runnable and still data-dependent? | [Reproduction guide](REPRODUCIBILITY.md), [forward guide](FORECASTING.md), [diagnostic API notes](../src/diagnostics/README.md) |
 

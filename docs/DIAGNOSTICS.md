@@ -26,15 +26,20 @@ sample. Reference inputs and parameters come from
 [research_parameters.json](../config/research_parameters.json). Use a new or
 empty output directory; existing results are not overwritten.
 
+For update-conditioned diagnostics, `No. Bids` and `No. Asks` must contain
+numeric, non-missing event counts for both ETF venues, futures and FX at every
+selected session label. The general input parser permits blank counts, but
+this command rejects them because an unknown count cannot be treated as zero.
+
 ## Outputs and study coverage
 
 | Output group | Calculation | Saved study coverage |
 | --- | --- | --- |
 | `microstructure_*.csv` | Quote/depth/trade coverage, distribution statistics, spread frequencies and 15-minute summaries | Sections 2 and 7; tables 41–42 and descriptive context |
-| `pricing_bias_decomposition.csv` | Signed error, MSE, squared bias and centred variance | Valuation diagnostics and table 35 |
-| `quote_signed_error_decomposition.csv` | Bid/ask errors decomposed into centre and full-width terms, before and after tick rounding | Cost and endpoint-error diagnostics |
-| `venue_segment_metrics.csv`, `opening_sse.csv` | Per-venue segment errors and first-21/24-label contributions to full-day squared error | Tables 43 and 46 |
-| `venue_paired_identity.csv`, `venue_context.csv` | Paired AUD/bps error identities and spread/depth/update context | Section 7 paired-venue interpretation |
+| `pricing_bias_decomposition.csv` | Signed error, MSE, squared bias and centred variance | Section 4 valuation-error diagnostics |
+| `quote_signed_error_decomposition.csv` | Bid/ask errors decomposed into centre and full-width terms after outward tick rounding | Table 35 cost and endpoint-error diagnostics |
+| `venue_segment_metrics.csv`, `opening_sse.csv` | Per-venue segment errors and first-21/24-label contributions to full-day squared error | Section 7 segment diagnostics and table 46 |
+| `venue_paired_identity.csv`, `venue_context.csv` | Paired AUD/bps error identities and spread/depth/update context | Section 7 paired-venue interpretation and table 43 |
 | `pricing_component_contributions.csv`, `dynamic_hedge_width_contributions.csv` | Controlled valuation-input and Q1–Q0 quote-width changes | Baseline rows underlying table 26 and cost attribution |
 | `fixed_fee_comparisons.csv` | One/five/infinite-basket fee dilution and comparison with market widths | Baseline rows underlying tables 37–38 |
 | `pricing_ablation.csv`, `pricing_mse_change.csv`, `pricing_economic_scale.csv` | Futures-only, FX-only and joint updates; order-dependent MSE changes; error size in ticks/spreads | Tables 20–22 |

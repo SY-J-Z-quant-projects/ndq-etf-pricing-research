@@ -1,4 +1,6 @@
-"""Scalar Q0/Q1 cost and quote functions (DATA_CONTRACT v1.0).
+"""Scalar Q0/Q1 cost and quote functions.
+
+The model equations are specified in docs/METHODOLOGY.md.
 
 All rates are dimensionless; all ETF amounts are AUD per unit. Decimal(str(x))
 is used at the boundary. Prefer Decimal or decimal strings to avoid an upstream
